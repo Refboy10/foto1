@@ -1,0 +1,418 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Photography and Videography Portfolio">
+    <title>ZAMRI STUDIO | Photography & Videography</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="header" id="header">
+        <nav class="navbar container">
+            <a href="#" class="logo">ZAMRI<span>STUDIO.</span></a>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-button">Let's Talk <i class="fas fa-arrow-up-right-from-square"></i></a>
+
+            <div class="menu-toggle" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content container">
+            <p class="hero-subtitle">
+                <span></span> PHOTOGRAPHY & VIDEOGRAPHY
+            </p>
+
+            <h1>
+                Capturing<br>
+                Moments,<br>
+                <span>Creating Stories.</span>
+            </h1>
+
+            <p class="hero-description">
+                We capture the beauty of every moment and turn it
+                into timeless visual stories that last forever.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn-primary">
+                    Explore My Work <i class="fas fa-arrow-right"></i>
+                </a>
+
+                <a href="#about" class="btn-outline">
+                    Discover More
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-bottom container">
+            <span>BASED IN INDONESIA</span>
+            <span>EST. 2024</span>
+            <div class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+                <i class="fas fa-arrow-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLIENT LOGOS -->
+    <section class="clients" aria-label="Client logos">
+        <div class="container clients-heading">
+            <p class="section-label">TRUSTED BY</p>
+        </div>
+
+        <div class="clients-marquee">
+            <div class="clients-track">
+                <div class="clients-group">
+                    <span class="client-logo">#</span>
+                    <span class="client-logo">#</span>
+                    <span class="client-logo">#</span>
+                    <span class="client-logo">#</span>
+                    <span class="client-logo">#</span>
+                </div>
+                <div class="clients-group" aria-hidden="true">
+                    <span class="client-logo">#</span>
+                    <span class="client-logo">#</span>
+                    <span class="client-logo">#</span>
+                    <span class="client-logo">#</span>
+                    <span class="client-logo">#</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about section-padding" id="about">
+        <div class="container about-grid">
+
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=900"
+                     alt="Photographer holding camera">
+
+                <div class="experience-box">
+                    <h2>05+</h2>
+                    <p>Years of<br>Experience</p>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <p class="section-label">ABOUT ME</p>
+
+                <h2>
+                    Behind Every<br>
+                    Frame, There's a<br>
+                    <span>Story to Tell.</span>
+                </h2>
+
+                <p>
+                    Hello! I'm a professional photographer and videographer
+                    who believes that every moment has its own story.
+                    Through photography and filmmaking, I transform
+                    ordinary moments into extraordinary memories.
+                </p>
+
+                <p>
+                    My passion is creating beautiful visuals with
+                    creativity, emotion, and attention to detail.
+                </p>
+
+                <div class="about-stats">
+                    <div>
+                        <h3>150+</h3>
+                        <span>Projects Completed</span>
+                    </div>
+
+                    <div>
+                        <h3>80+</h3>
+                        <span>Happy Clients</span>
+                    </div>
+
+                    <div>
+                        <h3>5+</h3>
+                        <span>Years Experience</span>
+                    </div>
+                </div>
+
+                <a href="#contact" class="text-link">
+                    Let's Work Together <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section class="portfolio section-padding" id="portfolio">
+        <div class="container">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">SELECTED WORKS</p>
+                    <h2>My Creative <span>Portfolio.</span></h2>
+                </div>
+
+                <p class="heading-description">
+                    A collection of moments, emotions, and stories
+                    captured through my lens.
+                </p>
+            </div>
+
+            <!-- FILTER BUTTON -->
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">All Works</button>
+                <button class="filter-btn" data-filter="photography">Photography</button>
+                <button class="filter-btn" data-filter="videography">Videography</button>
+                <button class="filter-btn" data-filter="wedding">Wedding</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+            </div>
+
+            <!-- GALLERY -->
+            <div class="portfolio-grid">
+
+                <div class="portfolio-item" data-category="photography">
+                    <img src="assets/images/hehe.jpg"
+                         alt="Portrait photography">
+                    <div class="portfolio-info">
+                        <span>PHOTOGRAPHY</span>
+                        <h3>Portrait Session</h3>
+                        <button class="view-btn" aria-label="View image">
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="wedding">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=900"
+                         alt="Wedding photography">
+                    <div class="portfolio-info">
+                        <span>WEDDING</span>
+                        <h3>Forever Begins</h3>
+                        <button class="view-btn" aria-label="View image">
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="commercial">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=900"
+                         alt="Product photography">
+                    <div class="portfolio-info">
+                        <span>COMMERCIAL</span>
+                        <h3>Product Campaign</h3>
+                        <button class="view-btn" aria-label="View image">
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="videography">
+                    <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=900"
+                         alt="Videography production">
+                    <div class="portfolio-info">
+                        <span>VIDEOGRAPHY</span>
+                        <h3>Visual Journey</h3>
+                        <button class="view-btn" aria-label="View image">
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="photography">
+                    <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=900"
+                         alt="Landscape photography">
+                    <div class="portfolio-info">
+                        <span>PHOTOGRAPHY</span>
+                        <h3>Golden Horizon</h3>
+                        <button class="view-btn" aria-label="View image">
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="commercial">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=900"
+                         alt="Commercial lifestyle photography">
+                    <div class="portfolio-info">
+                        <span>COMMERCIAL</span>
+                        <h3>Brand Identity</h3>
+                        <button class="view-btn" aria-label="View image">
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close image">
+            <i class="fas fa-times"></i>
+        </button>
+        <button class="lightbox-prev" aria-label="Previous image">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <img src="" alt="Portfolio preview" id="lightbox-img">
+        <button class="lightbox-next" aria-label="Next image">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+    </div>
+
+    <!-- SHOWREEL SECTION -->
+    <section class="showreel">
+        <div class="showreel-overlay"></div>
+
+        <div class="showreel-content">
+            <p class="section-label">WATCH MY SHOWREEL</p>
+            <h2>Every Frame Tells<br>A Different Story.</h2>
+
+            <button class="play-button" id="play-reel" aria-label="Play showreel">
+                <i class="fas fa-play"></i>
+            </button>
+
+            <p>CREATIVE FILM PRODUCTION</p>
+        </div>
+    </section>
+
+    <!-- VIDEO MODAL -->
+    <div class="video-modal" id="video-modal">
+        <button class="video-close" aria-label="Close video">
+            <i class="fas fa-times"></i>
+        </button>
+        <video id="showreel-video" controls playsinline>
+            <source src="assets/testing1.mp4" type="video/mp4">
+            Browser Anda tidak mendukung video.
+        </video>
+    </div>
+
+    <!-- SERVICES SECTION -->
+    <section class="services section-padding" id="services">
+        <div class="container">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">WHAT I DO</p>
+                    <h2>My Creative <span>Services.</span></h2>
+                </div>
+            </div>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-camera"></i></div>
+                    <span>01</span>
+                    <h3>Photography</h3>
+                    <p>
+                        Professional photography for portraits,
+                        events, products, and lifestyle.
+                    </p>
+                    <a href="#contact">Get in Touch <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-video"></i></div>
+                    <span>02</span>
+                    <h3>Videography</h3>
+                    <p>
+                        Cinematic video production that brings
+                        your ideas and stories to life.
+                    </p>
+                    <a href="#contact">Get in Touch <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-ring"></i></div>
+                    <span>03</span>
+                    <h3>Wedding Documentation</h3>
+                    <p>
+                        Capturing beautiful wedding memories
+                        with emotional storytelling.
+                    </p>
+                    <a href="#contact">Get in Touch <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-bullhorn"></i></div>
+                    <span>04</span>
+                    <h3>Commercial Content</h3>
+                    <p>
+                        Creative visual content for brands,
+                        advertisements, and businesses.
+                    </p>
+                    <a href="#contact">Get in Touch <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section-padding" id="contact">
+        <div class="container contact-container">
+
+            <p class="section-label">LET'S CREATE SOMETHING</p>
+
+            <h2>
+                Have A Story<br>
+                To <span>Tell?</span>
+            </h2>
+
+            <p>
+                Let's collaborate and create something extraordinary.
+                Get in touch and tell me about your project.
+            </p>
+
+            <a href="https://wa.me/6285190996838?text=Halo%2C%20saya%20tertarik%20dengan%20jasa%20fotografi%20dan%20videografi."
+               target="_blank" rel="noopener noreferrer" class="btn-primary">
+                Contact Me on WhatsApp <i class="fab fa-whatsapp"></i>
+            </a>
+
+            <div class="social-links">
+                <a href="https://www.instagram.com/muchzamri_?jplx=MWM1c3Jta2g0YWRsaQ==" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.tiktok.com/@bvrzam?_r=1&_t=ZS-9CAUq5cvhUU" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+                <a href="mailto:hello@example.com"><i class="fas fa-envelope"></i></a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#" class="logo">FRAME<span>STUDIO.</span></a>
+            <p>© <span id="year"></span> FRAME STUDIO. All Rights Reserved.</p>
+            <a href="#home" class="back-top">BACK TO TOP ↑</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
