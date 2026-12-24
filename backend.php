@@ -28,15 +28,6 @@ if (!file_exists($galleryHtaccess)) {
     );
 }
 
-$allowedTypes = [
-    'pdf'  => ['application/pdf'],
-    'doc'  => ['application/msword'],
-    'docx' => ['application/vnd.openxmlformats-officedocument.wordprocessingml.document'],
-    'xls'  => ['application/vnd.ms-excel'],
-    'xlsx' => ['application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'],
-    'ppt'  => ['application/vnd.ms-powerpoint'],
-    'pptx' => ['application/vnd.openxmlformats-officedocument.presentationml.presentation']
-];
 
 // =================================
 // INITIALIZE STORAGE
@@ -1118,7 +1109,7 @@ if (!$isLoggedIn):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Admin Login | FRAMESTUDIO</title>
+    <title>Admin Login | Zamri Studio</title>
 
     <style>
         * { box-sizing: border-box; }
@@ -1170,7 +1161,7 @@ if (!$isLoggedIn):
 
 <div class="login-box">
 
-    <h2>FRAME<span>STUDIO.</span></h2>
+    <h2>Zamri <span>Studio.</span></h2>
     <p>Administrator Login</p>
 
     <?php if (!empty($error)): ?>
@@ -1280,7 +1271,7 @@ $totalSize = (int)$pdo->query(
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Document Manager | FRAMESTUDIO</title>
+    <title>Document Manager | ZAMRISTUDIO</title>
 
     <style>
 
@@ -1609,7 +1600,7 @@ $totalSize = (int)$pdo->query(
 
 <header>
 
-    <h2>FRAME<span>STUDIO.</span></h2>
+    <h2>ZAMRI<span>STUDIO.</span></h2>
 
     <form method="POST">
         <input type="hidden"
@@ -1630,7 +1621,7 @@ $totalSize = (int)$pdo->query(
     <h1>Document Manager</h1>
 
     <p style="color:#aaa">
-        Kelola seluruh dokumen FRAMESTUDIO.
+        Kelola seluruh dokumen ZAMRISTUDIO.
     </p>
 
     <?php showFlash(); ?>
@@ -1890,152 +1881,6 @@ $totalSize = (int)$pdo->query(
     </div>
 
 </section>
-
-    <!-- UPLOAD -->
-
-    <div class="upload-box">
-
-        <h3>Upload Dokumen Baru</h3>
-
-        <form method="POST" enctype="multipart/form-data">
-
-            <input type="hidden"
-                   name="csrf_token"
-                   value="<?= e(csrfToken()) ?>">
-
-            <input
-                type="file"
-                name="document"
-                accept=".pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx"
-                required
-            >
-
-            <button type="submit" name="upload">
-                + Upload Document
-            </button>
-
-        </form>
-
-        <p style="color:#999;font-size:12px">
-            PDF, DOC, DOCX, XLS, XLSX, PPT, PPTX. Maksimal 10 MB.
-        </p>
-
-    </div>
-
-    <!-- SEARCH -->
-
-    <form method="GET" class="search-form">
-
-        <input
-            type="text"
-            name="search"
-            placeholder="Cari dokumen..."
-            value="<?= e($search) ?>"
-        >
-
-        <button type="submit">Search</button>
-
-        <?php if ($search !== ''): ?>
-            <a href="backend.php" class="download">Reset</a>
-        <?php endif; ?>
-
-    </form>
-
-    <!-- DOCUMENT TABLE -->
-
-    <div class="table-wrapper">
-
-        <table>
-
-            <thead>
-                <tr>
-                    <th>No</th>
-                    <th>Nama Dokumen</th>
-                    <th>Format</th>
-                    <th>Ukuran</th>
-                    <th>Tanggal Upload</th>
-                    <th>Aksi</th>
-                </tr>
-            </thead>
-
-            <tbody>
-
-                <?php if (empty($documents)): ?>
-
-                    <tr>
-                        <td colspan="6" style="text-align:center">
-                            Belum ada dokumen.
-                        </td>
-                    </tr>
-
-                <?php else: ?>
-
-                    <?php foreach ($documents as $index => $document): ?>
-
-                        <tr>
-
-                            <td><?= $index + 1 ?></td>
-
-                            <td>
-                                <?= e($document['original_name']) ?>
-                            </td>
-
-                            <td>
-                                <?= strtoupper(e($document['file_extension'])) ?>
-                            </td>
-
-                            <td>
-                                <?= formatSize($document['file_size']) ?>
-                            </td>
-
-                            <td>
-                                <?= e($document['uploaded_at']) ?>
-                            </td>
-
-                            <td>
-
-                                <div class="actions">
-
-                                    <a
-                                        class="download"
-                                        href="backend.php?download=<?= (int)$document['id'] ?>"
-                                    >
-                                        Download
-                                    </a>
-
-                                    <form method="POST"
-                                          onsubmit="return confirm('Yakin ingin menghapus dokumen ini?')">
-
-                                        <input type="hidden"
-                                               name="csrf_token"
-                                               value="<?= e(csrfToken()) ?>">
-
-                                        <button
-                                            type="submit"
-                                            name="delete"
-                                            value="<?= (int)$document['id'] ?>"
-                                            class="danger"
-                                        >
-                                            Delete
-                                        </button>
-
-                                    </form>
-
-                                </div>
-
-                            </td>
-
-                        </tr>
-
-                    <?php endforeach; ?>
-
-                <?php endif; ?>
-
-            </tbody>
-
-        </table>
-
-    </div>
 
 </main>
 

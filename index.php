@@ -217,40 +217,6 @@ function galleryUrl($filename) {
 
 <section class="clients" aria-label="Client logos">
 
-    <div class="container clients-heading">
-
-        <p class="section-label">TRUSTED BY</p>
-
-    </div>
-
-    <div class="clients-marquee">
-
-        <div class="clients-track">
-
-            <div class="clients-group">
-
-                <span class="client-logo">#</span>
-                <span class="client-logo">#</span>
-                <span class="client-logo">#</span>
-                <span class="client-logo">#</span>
-                <span class="client-logo">#</span>
-
-            </div>
-
-            <div class="clients-group" aria-hidden="true">
-
-                <span class="client-logo">#</span>
-                <span class="client-logo">#</span>
-                <span class="client-logo">#</span>
-                <span class="client-logo">#</span>
-                <span class="client-logo">#</span>
-
-            </div>
-
-        </div>
-
-    </div>
-
 </section>
 
 
